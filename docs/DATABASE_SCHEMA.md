@@ -1,5 +1,9 @@
 # MaintHub — Database Schema & Architecture
 
+> [!NOTE]
+> **Project Status: Final Schema Specification**  
+> This project is officially completed and concluded. **No further development will be done.** This document specifies the final database schema, entity relationships, indexes, and tables.
+
 This document specifies the database architecture, table definitions, entity relationships, indexes, enums, and auto-migration mechanisms for the **MaintHub** system.
 
 ---
@@ -187,3 +191,7 @@ When the Flask backend starts (`app/__init__.py`), it executes `_auto_migrate(ap
 3. **Machine Catalog Synchronization:**
    - Compares existing database machines against `seed.py` (379 machines across 6 departments).
    - Inserts any missing machines automatically without duplicating existing records.
+
+---
+
+*Signed off by Team MaintHub*

@@ -1,11 +1,15 @@
 # MaintHub — Machine Maintenance Management System
 
-[![Status](https://img.shields.io/badge/Status-Production%20Ready-brightgreen)]()
+[![Status](https://img.shields.io/badge/Status-Officially%20Completed%20%7C%20Archived-brightgreen)]()
 [![License](https://img.shields.io/badge/License-MIT-blue)](LICENSE)
 [![Python](https://img.shields.io/badge/Python-3.9%2B-blue)](https://www.python.org/)
 [![Flask](https://img.shields.io/badge/Flask-3.0.3-black)](https://flask.palletsprojects.com/)
 [![Flutter](https://img.shields.io/badge/Flutter-3.0%2B-blue)](https://flutter.dev)
 [![Database](https://img.shields.io/badge/Database-MySQL%208.0%20%7C%20SQLite-orange)](https://www.mysql.com/)
+
+> [!IMPORTANT]
+> **Project Status: Officially Concluded**  
+> This project is officially over. All planned features, multi-department workflows, auto-scheduling engines, and documentation suites have been completed in full. **No further development will be done.** The repository is finalized and signed off.
 
 A modern, full-stack **Machine Maintenance Management System (CMMS)** designed for industrial textile manufacturing facilities. Automates equipment maintenance scheduling, predictive overdue alerting, technician assignments, and service history tracking across all manufacturing departments.
 
@@ -244,15 +248,16 @@ Detailed schemas, query parameters, and JSON payloads: see [`docs/API_SPECIFICAT
 
 ## 🤝 Contributing
 
-We welcome contributions! Please review [`CONTRIBUTING.md`](CONTRIBUTING.md) before submitting pull requests.
+> **Notice:** This project is officially closed and signed off. **No further development will be done**, and pull requests or feature additions are no longer accepted.
 
-1. Create a feature branch: `git checkout -b feature/your-feature`
-2. Commit your changes following [Conventional Commits](https://www.conventionalcommits.org/): `git commit -m 'feat: add equipment report export'`
-3. Push to the branch: `git push origin feature/your-feature`
-4. Open a Pull Request for review.
+Historical collaboration guidelines and architecture practices remain documented in [`CONTRIBUTING.md`](CONTRIBUTING.md) for archival and reference purposes.
 
 ---
 
 ## 📜 License
 
 This project is licensed under the MIT License — see the [LICENSE](LICENSE) file for details.
+
+---
+
+*Signed off by Team MaintHub*

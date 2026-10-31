@@ -1,5 +1,9 @@
 # MaintHub — Local Development Setup Guide
 
+> [!NOTE]
+> **Project Status: Final Stable Release**  
+> This project is officially completed and concluded. **No further development will be done.** These instructions document local environment setup for the finalized release.
+
 Follow this step-by-step guide to configure and run the full **MaintHub** stack (Backend, Database, and Mobile App) on your local development machine.
 
 ---
@@ -183,3 +187,7 @@ In Android Emulators, `localhost` refers to the emulator itself. Always use `htt
 
 ### 3. Physical phone cannot connect to backend
 Ensure your computer and phone are connected to the same Wi-Fi network, and permit incoming TCP connections on port 5000 through the Windows Firewall.
+
+---
+
+*Signed off by Team MaintHub*

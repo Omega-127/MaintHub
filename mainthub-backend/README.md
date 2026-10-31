@@ -3,7 +3,11 @@
 [![Python](https://img.shields.io/badge/Python-3.9%2B-blue)](https://www.python.org/)
 [![Flask](https://img.shields.io/badge/Flask-3.0.3-black)](https://flask.palletsprojects.com/)
 [![License](https://img.shields.io/badge/License-MIT-green)](../LICENSE)
-[![Status](https://img.shields.io/badge/Status-Production%20Ready-brightgreen)]()
+[![Status](https://img.shields.io/badge/Status-Officially%20Completed%20%7C%20Archived-brightgreen)]()
+
+> [!IMPORTANT]
+> **Project Status: Officially Concluded**  
+> The MaintHub backend service is officially complete. All REST APIs, auto-migration logic, background schedulers, and multi-department machinery endpoints are finalized. **No further development will be done.**
 
 The REST API backend for **MaintHub**, managing equipment registries, technician authentication, automated maintenance intervals, APScheduler background alerting, and database operations across 6 textile mill departments.
 
@@ -156,3 +160,7 @@ docker run -p 5000:5000 \
   -e JWT_SECRET_KEY="production-secret" \
   mainthub-backend
 ```
+
+---
+
+*Signed off by Team MaintHub*

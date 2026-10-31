@@ -1,5 +1,9 @@
 # MaintHub — API Specification
 
+> [!NOTE]
+> **Project Status: Final API Specification**  
+> This project is officially completed and concluded. **No further development will be done.** This document reflects the complete and frozen REST API contracts.
+
 Welcome to the REST API documentation for **MaintHub**, a machine maintenance management system.
 
 - **Base URL (Production):** `https://mainthub-backend.onrender.com/api`
@@ -521,3 +525,7 @@ All errors return JSON with an `error` key:
 | `404 Not Found` | Resource not found | Machine or user ID does not exist |
 | `409 Conflict` | Conflict with existing state | Email already registered |
 | `500 Internal Error` | Server or database exception | DB connection dropped, unhandled crash |
+
+---
+
+*Signed off by Team MaintHub*

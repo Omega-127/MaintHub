@@ -1,5 +1,9 @@
 # MaintHub — System Architecture & Design
 
+> [!NOTE]
+> **Project Status: Final Architecture Design**  
+> This project is officially completed and concluded. **No further development will be done.** This document outlines the finalized multi-tier system architecture and security model.
+
 This document details the architectural principles, component structure, security model, and data flow of the **MaintHub** platform.
 
 ---
@@ -159,3 +163,7 @@ MaintHub features a non-blocking background scheduler powered by `APScheduler`:
 3. **Secure Mobile Storage:** On Android, tokens are encrypted and kept in KeyStore-backed `flutter_secure_storage`.
 4. **CORS Hardening:** Configured via `flask-cors` to govern allowed cross-origin requests.
 5. **SQL Injection Prevention:** All database operations utilize SQLAlchemy ORM parameterized queries or bound parameters.
+
+---
+
+*Signed off by Team MaintHub*

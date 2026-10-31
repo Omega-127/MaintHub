@@ -1,5 +1,9 @@
 # Contributor Covenant Code of Conduct
 
+> [!NOTE]
+> **Project Status: Archived**  
+> This project is officially concluded and development has ceased. This Code of Conduct is maintained as an archive of the project's community standards.
+
 ## Our Pledge
 
 We as members, contributors, and leaders pledge to make participation in our
@@ -126,3 +130,7 @@ enforcement ladder](https://github.com/mozilla/diversity).
 For answers to common questions about this code of conduct, see the FAQ at
 https://www.contributor-covenant.org/faq. Translations are available at
 https://www.contributor-covenant.org/translations.
+
+---
+
+*Signed off by Team MaintHub*

@@ -1,5 +1,9 @@
 # MaintHub — Database Operations Guide
 
+> [!NOTE]
+> **Project Status: Final Release**  
+> This project is officially completed and signed off. **No further development will be done.** This guide serves as the definitive reference for the finalized database operations and auto-migration engine.
+
 This guide covers database setup, seeding, manual migrations, query patterns, and troubleshooting for **MaintHub**.
 
 ---
@@ -208,3 +212,7 @@ SELECT COUNT(*) FROM machines;
 -- DELETE FROM machines;
 -- Restarting backend will re-seed all 379 machines automatically!
 ```
+
+---
+
+*Signed off by Team MaintHub*

@@ -1,5 +1,9 @@
 # Contributing to MainHub
 
+> [!IMPORTANT]
+> **Project Status: Officially Concluded**  
+> This project is officially over. **No further development will be done**, and new issues, pull requests, or feature contributions will no longer be accepted. This guide is retained solely for archival and historical reference.
+
 Thank you for being part of the MainHub team! This guide covers everything you need to know to contribute effectively — branching, commits, code style, reviews, and more.
 
 ---
@@ -552,5 +556,9 @@ docker logs mainthub-mysql     # view DB logs
 
 ---
 
-*Last updated: August 2026*
-*MainHub Team*
+*Last updated: August 2026*  
+*Project Status: Completed & Concluded — No further development*
+
+---
+
+*Signed off by Team MaintHub*

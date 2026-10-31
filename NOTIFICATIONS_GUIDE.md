@@ -1,5 +1,9 @@
 # MaintHub — In-App Notifications & Scheduling Guide
 
+> [!NOTE]
+> **Project Status: Final Release**  
+> This project is officially completed and concluded. **No further development will be done.** This document outlines the finalized operational architecture of the in-app notifications and background scheduling engine.
+
 MaintHub features an automated background notification and scheduling engine that alerts technicians and maintenance administrators when machinery is due or overdue for servicing across all 6 textile mill departments.
 
 ---
@@ -278,3 +282,7 @@ JOIN users u ON n.user_id = u.id
 ORDER BY n.created_at DESC 
 LIMIT 10;
 ```
+
+---
+
+*Signed off by Team MaintHub*

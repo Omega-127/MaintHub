@@ -1,5 +1,9 @@
 # MainHub — Deployment Guide
 
+> [!NOTE]
+> **Project Status: Final Release**  
+> This project is officially completed and concluded. **No further development will be done.** This guide reflects the final production deployment configuration for Railway and Render.
+
 This guide covers deploying MainHub to production — backend on Render, database on Railway, and Flutter app as an Android APK.
 
 ---
@@ -602,5 +606,9 @@ git status
 
 ---
 
-*Last updated: August 2026*
-*MainHub Team*
+*Last updated: August 2026*  
+*Project Status: Completed & Concluded — No further development*
+
+---
+
+*Signed off by Team MaintHub*
